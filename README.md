@@ -17,9 +17,36 @@
 ## 纪律
 只增不覆盖：增补以 append 档追加并附 sha256，正本文档永不改写。
 
+## 道统语义 | 工程语义 映射表
+
+| 道统语义 | 工程语义 |
+|---|---|
+| 定名正册 | 权威登记册（JSON 正本，只增不覆盖） |
+| 校和账本（+sha256） | SHA-256 校验和清单（标准行/裸哈希两种格式） |
+| 铭文链 | 构件级哈希链（hash/prev_hash/chain_hash，head_chain_hash 收口） |
+| 谳定档 | 裁决确认档（append 确认件） |
+| 汇编档 | 全量汇编对账件（components_total 对账） |
+| 登记守卫 | `nomenclature_guard`（校和互证＋链核验＋对账＋HMAC 封印，篡改现形） |
+| 巡检 | `audit`（只读审计，发现逐条入 findings） |
+
+## 登记守卫（六件套）
+
+定名有册，册册可验。`nomenclature_guard.py` 提供四职：
+1. **校和互证**——重算各册 SHA-256 与 `.sha256` 账本对读，篡改或误记现形（TamperError）；
+2. **铭文链核验**——全目 v2 构件哈希、链环、链值、链首、count 五验，断链现形；
+3. **增补对账**——汇编档与全目 v2 撞码/总数对账，README 目录与登记册对账；
+4. **封印防篡改**——审计报告 HMAC-SHA256 封印，验封不符即报；safe_mode 只读。
+
+```bash
+python3 nomenclature_cli.py self          # 六断言自检
+python3 nomenclature_cli.py demo          # 合成册全链演示
+python3 nomenclature_cli.py audit .       # 巡检本正册仓
+python3 -m unittest discover -s . -t .    # 单元测试
+```
+
 ---
 *元极恒一 · 定名有册 · 2026-11-02~03 定谳*
 
 ## Usage
 
-本仓为文档/设计稿集合，无需安装，直接浏览文件即可。
+本仓为文档/设计稿集合，无需安装，直接浏览文件即可；登记守卫为纯标准库实现，克隆后即可运行上方命令。
