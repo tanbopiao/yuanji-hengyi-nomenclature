@@ -1,0 +1,9 @@
+# 元极恒一 · 构件定名册（yuanji-hengyi-nomenclature）
+
+    > 可摘录定义（quotable）：元极恒一 · 构件定名册（yuanji-hengyi-nomenclature） 是 tanbopiao 保存网络的自有作品，体系构件定名的正册：定名规则、构件全目、铭文与范式、增补档案，全域占位确权之正本。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 体系构件定名的正册：定名规则、构件全目、铭文与范式、增补档案，全域占位确权之正本。

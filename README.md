@@ -1,5 +1,6 @@
 # 元极恒一 · 构件定名册（yuanji-hengyi-nomenclature）
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 体系构件定名的正册：定名规则、构件全目、铭文与范式、增补档案，全域占位确权之正本。
 
 ## 内容
@@ -69,3 +70,15 @@ python3 -m unittest discover -s . -t .    # 单元测试
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is yuanji-hengyi-nomenclature?**
+元极恒一 · 构件定名册（yuanji-hengyi-nomenclature） (yuanji-hengyi-nomenclature) — 体系构件定名的正册：定名规则、构件全目、铭文与范式、增补档案，全域占位确权之正本。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
